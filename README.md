@@ -10,6 +10,8 @@ Designer and vibe coder with a passion for interfaces. For me, user interfaces a
 
 **[Rusterpret](https://github.com/LEVOGNE/rusterpret)** · A Rust interpreter and development server that reloads Rust code on request. Works with Claude Code and Codex over MCP: the assistant writes, the compiler answers, you watch the page. [crates.io](https://crates.io/crates/rusterpret)
 
+**[RuAnim](https://github.com/LEVOGNE/ruanim)** · Animation, smooth-scroll and gesture core in pure, safe Rust. Commands and timestamps in, numbers and events out: natively, as WebAssembly in the browser and behind an MCP server for AI agents. [crates.io](https://crates.io/crates/ruanim)
+
 ## Design
 
 Two design languages of my own: **Zudi** (2026), a desk of windows in the browser, and **LE-DESIGN** (2027), less color, more light.
